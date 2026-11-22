@@ -41,3 +41,11 @@ iCloud 키체인으로 동기화되어 아이폰·아이패드에서도 바로 �
 ## 면책
 
 삼성전자·애플과 관계없는 개인 프로젝트입니다. 본인 데이터를 옮기는 용도로만 사용하세요. 사용에 따른 책임은 사용자에게 있습니다.
+
+---
+
+## 제작자
+
+**sungomi** · [github.com/sungomi](https://github.com/sungomi)
+
+© 2026 sungomi. All rights reserved. 자세한 내용은 [LICENSE](LICENSE)를 보세요.
